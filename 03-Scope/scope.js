@@ -1,5 +1,4 @@
 // Global Scope
-
 const company = "APSS Media";
 
 function printCompany() {
@@ -9,7 +8,6 @@ function printCompany() {
 printCompany();
 
 // Function Scope
-
 function employee() {
     var name = "Chaitanya";
     console.log(name);
@@ -18,7 +16,6 @@ function employee() {
 employee();
 
 // Block Scope
-
 if (true) {
     let city = "Pune";
     const state = "Maharashtra";
@@ -27,15 +24,12 @@ if (true) {
 }
 
 // var vs let
-
 if (true) {
     var language = "JavaScript";
 }
-
 console.log(language);
 
 // let example
-
 if (true) {
     let framework = "React";
     console.log(framework);
